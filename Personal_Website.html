@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Website - Angelo</title>
+    <style>
+        body { background-color: #000; color: #fff; font-family: sans-serif; margin: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; position: relative; overflow: hidden; }
+        .corner { position: absolute; width: 150px; opacity: 0.5; }
+        .top-left { top: 10px; left: 10px; }
+        .bottom-right { bottom: 10px; right: 10px; transform: rotate(180deg); }
+        h1 { font-family: 'Brush Script MT', cursive; font-size: 80px; color: #666; margin-bottom: 50px; }
+        .btn-container { display: flex; flex-direction: column; gap: 20px; }
+        .nav-btn { background: none; border: 2px solid #fff; border-radius: 50px; padding: 15px 60px; font-size: 24px; cursor: pointer; text-decoration: none; text-align: center; transition: 0.3s; }
+        .nav-btn:hover { background: rgba(255,255,255,0.1); transform: scale(1.05); }
+        .about { color: #8a7cff; }
+        .current { color: #50fa7b; }
+        .goals { color: #ffb86c; }
+        .footer-name { position: absolute; bottom: 20px; left: 20px; font-family: cursive; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <div class="corner top-left"><img src="decoration.png" style="width:100%; filter: invert(1);"></div>
+    
+    <h1>Personal Website</h1>
+
+    <div class="btn-container">
+        <a href="About_me.html" class="nav-btn about">About <span style="color:#00ffff">me</span></a>
+        <a href="Current_Life.html" class="nav-btn current">Current <span style="color:#00ff00">Life</span></a>
+        <a href="Goals_MyDream.html" class="nav-btn goals">Goals & My Dream</a>
+    </div>
+
+    <div class="footer-name">Uy, Angelo Pey A.</div>
+</body>
+</html>
